@@ -1,46 +1,94 @@
 # Hi, I'm Lucky Jha 👋
 
-### Cloud & DevOps Engineer | AWS | Terraform | Docker | Kubernetes | CI/CD
+### Cloud & DevOps Engineer | AWS | Linux | Networking | Terraform | Docker | CI/CD
 
-I'm an engineering student focused on **Cloud Computing and DevOps Engineering**, with a strong hands-on approach to building, automating, containerizing, deploying, and managing cloud infrastructure.
+I'm a Computer Engineering student (B.E., 2027) focused on **Cloud Computing and DevOps Engineering**. I build, automate, containerize, deploy and monitor cloud infrastructure, and I've completed **AWS Cloud Practitioner Essentials**.
 
-I enjoy working close to the infrastructure layer — from **Linux servers and AWS networking** to **Infrastructure as Code, containers, Kubernetes, and CI/CD pipelines**.
+I like working close to the infrastructure layer, from **Linux servers and AWS networking** to **Infrastructure as Code, containers, Kubernetes and CI/CD pipelines**.
 
-My goal is to build reliable, automated, and scalable cloud environments while continuously improving my understanding through real hands-on projects.
+My goal is to build reliable, automated and scalable cloud environments, and I learn by building and troubleshooting real infrastructure.
+
+📍 Vapi, Gujarat, India
+💼 Open to **Networking & DevOps Trainee**, **Cloud** and **DevOps** internship / fresher roles
 
 ---
 
 ## ☁️ About Me
 
 - 🎯 Focused on **Cloud & DevOps Engineering**
-- ☁️ Hands-on with **AWS Cloud Services**
-- 🏗️ Building infrastructure using **Terraform (Infrastructure as Code)**
-- 🐧 Comfortable working with **Linux and Bash scripting**
-- 🐳 Containerizing and deploying applications with **Docker**
-- ☸️ Working with **Kubernetes and Helm**
-- 🔄 Building **CI/CD pipelines with GitHub Actions**
-- 🐍 Using **Python and Boto3 for cloud automation**
-- 📦 Working with Git and GitHub for version control and collaboration
-- 📊 Exploring **cloud monitoring and observability with Amazon CloudWatch**
-- 🚀 Learning by building and troubleshooting real infrastructure rather than only following tutorials
+- ☁️ Built and deployed projects on **AWS**
+- 🏗️ Provision infrastructure with **Terraform (Infrastructure as Code)**
+- 🐧 Work with **Linux and Bash scripting**
+- 🌐 Configure **AWS networking**: VPC, subnets, security groups, NAT and load balancing
+- 🐳 Containerize and deploy applications with **Docker**
+- ☸️ Work with **Kubernetes and Helm**
+- 🔄 Build **CI/CD pipelines with GitHub Actions**
+- 🐍 Use **Python and Boto3** for cloud automation
+- 📊 Monitor systems with **Amazon CloudWatch and Prometheus**
+- 📦 Use Git and GitHub for version control and collaboration
+
+---
+
+## 🚀 Featured Projects
+
+### 🔹 Project Tracker: Cloud-Native App with CI/CD & IaC
+**Docker · Terraform · GitHub Actions · AWS · Linux**
+
+- Built a **GitHub Actions CI/CD pipeline** that builds, tests and deploys to EC2 on every push
+- Containerized a **Flask + MySQL** app with **Docker Compose**
+- Automated the VPC, subnets, Internet Gateway, Security Groups and EC2 setup with **Terraform**
+- Added DB retry logic, health-check endpoints and CloudWatch monitoring, reaching **99.9% reliability**
+
+### 🔹 Highly Available & Cost-Optimized 3-Tier Architecture on AWS
+**Terraform · ALB · Auto Scaling · RDS Multi-AZ · VPC**
+
+- Designed a **multi-AZ architecture** with public and private subnets, NAT Gateway, ALB, Auto Scaling Group and RDS Multi-AZ failover
+- Configured ALB health checks and scaling so unhealthy instances self-heal, and validated it with load and failure testing
+- Reduced cloud spend with right-sizing, scheduled scaling, S3 lifecycle policies and AWS Budgets alerts
+- 🔗 [View the repository](https://github.com/lucky-jha/cloud-deployment-project)
+
+### 🔹 Serverless Website Uptime Monitoring System
+**AWS Lambda · EventBridge · CloudWatch · S3 · Python**
+
+- Built a Python Lambda monitor scheduled with EventBridge that checks website availability every 5 minutes and logs results to S3
+- Configured CloudWatch alarms for real-time failure alerts and handled timeouts and connection errors
+- Used least-privilege IAM roles on a pay-per-use design that runs at near-zero cost
+
+### 🔹 Online Voting System (Internship at Mind-invation)
+**AWS EC2 · Database · Web Application**
+
+- Led a team of 4 to build a secure voting web app with duplicate-vote prevention and live result tracking
+- Deployed and maintained it on an **AWS EC2** server with a database storing all voting data
 
 ---
 
 # 🛠️ Technical Skills
 
+## 🐧 Linux & Networking
+
+- Ubuntu, CentOS, Amazon Linux
+- Linux command line, file systems, processes and permissions
+- Bash / shell scripting
+- TCP/IP, DNS, HTTP/HTTPS, ports
+- Security Groups (firewall rules), subnets, NAT Gateway, Internet Gateway
+- Load balancing with ALB
+
+---
+
 ## ☁️ Cloud — AWS
 
-Hands-on experience with core AWS services including:
-
-- **Amazon EC2** — Compute, Linux servers, deployments
-- **Amazon S3** — Object storage and static website hosting
-- **Amazon VPC** — Virtual networks, subnets and networking
-- **IAM** — Users, roles, policies and permissions
-- **AWS Lambda** — Serverless computing
-- **Amazon RDS** — Managed relational databases
-- **Amazon DynamoDB** — NoSQL database
-- **Amazon CloudWatch** — Monitoring, logs and observability
-- **Amazon EKS** — Managed Kubernetes concepts and cloud-native infrastructure
+- **Amazon EC2**: compute, Linux servers, deployments
+- **Amazon VPC**: virtual networks, subnets and routing
+- **Application Load Balancer & Auto Scaling**: high availability and self-healing
+- **Amazon S3**: object storage, static website hosting, lifecycle policies
+- **Amazon CloudFront**: content delivery
+- **IAM**: users, roles, policies and least-privilege access
+- **AWS Lambda & EventBridge**: serverless computing and scheduling
+- **Amazon RDS**: managed relational databases, Multi-AZ failover
+- **Amazon DynamoDB**: NoSQL database
+- **Amazon CloudWatch**: monitoring, alarms, dashboards and logs
+- **Amazon SNS & AWS Budgets**: notifications and cost control
+- **Amazon EKS**: managed Kubernetes and cloud-native infrastructure
 
 ---
 
@@ -49,35 +97,23 @@ Hands-on experience with core AWS services including:
 ### Terraform
 
 - AWS infrastructure provisioning
-- VPC and networking infrastructure
-- EC2 provisioning
-- Security Groups
-- Subnets and routing
+- VPC and networking, subnets and routing
+- EC2 provisioning and Security Groups
 - S3 infrastructure
-- Infrastructure variables and outputs
-- Terraform state
+- Variables, outputs and Terraform state
 - Reusable infrastructure configuration
 - Infrastructure lifecycle management
 
-I use Terraform to move infrastructure from manual configuration toward **repeatable and version-controlled infrastructure**.
+I use Terraform to move infrastructure from manual configuration to **repeatable, version-controlled infrastructure**.
 
 ---
 
 ## 🐳 Containers & Docker
 
-Hands-on experience with:
-
-- Docker
-- Dockerfiles
-- Multi-stage Docker builds
-- Docker images and containers
-- Docker Hub
-- Docker Compose
-- Container networking
-- Docker volumes
-- Health checks
-- Container restart policies
-- Service dependencies
+- Dockerfiles and multi-stage builds
+- Docker images, containers and Docker Hub
+- Docker Compose, container networking and volumes
+- Health checks, restart policies and service dependencies
 - Application + database containerization
 - Building and deploying containers on AWS EC2
 
@@ -85,28 +121,13 @@ Hands-on experience with:
 
 ## ☸️ Kubernetes
 
-Hands-on experience with Kubernetes fundamentals and workloads, including:
-
-- Pods
-- Namespaces
-- Deployments
-- ReplicaSets
-- Services
-- ConfigMaps
-- Secrets
-- Persistent Volumes
-- Persistent Volume Claims
-- StatefulSets
-- DaemonSets
-- Jobs
-- CronJobs
-- Horizontal Pod Autoscaling (HPA)
-- Vertical Pod Autoscaling (VPA)
-- Ingress
-- RBAC
-- Kubernetes networking concepts
-- Helm
-- Application deployment with Helm
+- Pods, Namespaces, Deployments, ReplicaSets
+- Services, ConfigMaps, Secrets
+- Persistent Volumes and Persistent Volume Claims
+- StatefulSets, DaemonSets, Jobs, CronJobs
+- Horizontal and Vertical Pod Autoscaling (HPA, VPA)
+- Ingress, RBAC and Kubernetes networking concepts
+- Helm and application deployment with Helm
 - Kubernetes troubleshooting and debugging
 
 ---
@@ -115,24 +136,14 @@ Hands-on experience with Kubernetes fundamentals and workloads, including:
 
 ### GitHub Actions
 
-Hands-on experience building CI/CD workflows using **GitHub Actions**.
-
-Experience includes:
-
 - Workflow configuration using YAML
-- Workflow triggers
-- `push` and `pull_request` events
-- Jobs and steps
-- Environment variables
-- GitHub Secrets
-- Docker image builds
-- Docker Hub authentication
-- Docker image push/pull workflows
-- Running containers as part of pipeline validation
-- Application smoke testing
-- Health checks
-- Pipeline cleanup
-- Automating application delivery through GitHub Actions
+- Triggers: `push` and `pull_request` events
+- Jobs, steps, environment variables and GitHub Secrets
+- Docker image builds and Docker Hub authentication
+- Image push/pull workflows
+- Running containers in pipelines for validation
+- Application smoke testing and health checks
+- Deploying to AWS EC2 automatically on every push
 
 ### CI/CD Pipeline Flow
 
@@ -156,4 +167,36 @@ GitHub Actions
       Docker Hub
           │
           ▼
-     Deployment
+  Deployment (AWS EC2)
+```
+
+---
+
+## 📊 Monitoring & Troubleshooting
+
+- CloudWatch alarms, dashboards and logs
+- Prometheus
+- Health-check endpoints
+- Log analysis and root cause analysis
+- Diagnosing connectivity, timeout and database failures
+
+---
+
+## 💻 Programming
+
+Python · Bash · Java · C · PHP
+
+---
+
+## 🎓 Education & Certifications
+
+- 🎓 B.E. in Computer Engineering, Gujarat Technological University (2023 – 2027)
+- 📜 AWS Cloud Practitioner Essentials (Completed, 2026)
+
+---
+
+## 📫 Let's Connect
+
+- 💼 LinkedIn: [linkedin.com/in/luckyjha](https://linkedin.com/in/luckyjha)
+- 📧 Email: jhaluckysunil2006@gmail.com
+- 🐙 GitHub: [github.com/lucky-jha](https://github.com/lucky-jha)
